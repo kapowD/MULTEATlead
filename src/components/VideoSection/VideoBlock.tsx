@@ -5,7 +5,7 @@ import { useState } from "react"
 import styles from "./styles.module.scss"
 import { VideoBlockProps } from "./types"
 
-const VideoBlock = ({ videoUrl, title, description, thumbnail }: VideoBlockProps) => {
+const VideoBlock = ({ videoUrl, title, description, thumbnail, showTitle = true }: VideoBlockProps) => {
     const [playing, setPlaying] = useState(false)
 
     return (
@@ -16,13 +16,13 @@ const VideoBlock = ({ videoUrl, title, description, thumbnail }: VideoBlockProps
                     <span className={styles.playIcon}><Play size={24} fill="currentColor" aria-hidden="true" /></span>
                 </button>
             </div>
-            <div className={styles.content}>
+            {showTitle && <div className={styles.content}>
                 <div>
                     <h2 className={styles.blockTitle}>{title}</h2>
                     {description && <p className={styles.description}>{description}</p>}
 
                 </div>
-            </div>
+            </div>}
             <Dialog open={playing} onClose={() => setPlaying(false)} aria-labelledby={`video-${videoUrl.split("/").pop()}`} maxWidth={false} classes={{ paper: styles.dialog }}>
                 <DialogTitle id={`video-${videoUrl.split("/").pop()}`} className={styles.dialogHeader}>
                     <span>{title}</span>

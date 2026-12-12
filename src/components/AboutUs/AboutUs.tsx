@@ -1,7 +1,10 @@
-import { Container, Divider } from "@mui/material"
+﻿import { Container, Divider } from "@mui/material"
+
+import { videoData } from "../VideoSection/data"
+import VideoBlock from "../VideoSection/VideoBlock"
 
 import styles from "./AboutUs.module.scss"
-// import ReactPlayer from "react-player";
+const aboutVideo = videoData.find((video) => video.videoUrl.endsWith("562e82f7a2bb045f1870d323378c5680"))
 
 const AboutUs = () => {
     return (
@@ -32,21 +35,7 @@ const AboutUs = () => {
                     </div>
 
                     <div className={styles.videoContainer}>
-                        {/* <ReactPlayer
-                            url="https://www.youtube.com/watch?v=example"
-                            width="100%"
-                            height="400px"
-                            controls
-                        /> */}
-                        <iframe
-                            title="Видео о продукции MULTEAT"
-                            width="720"
-                            height="405"
-                            src="https://rutube.ru/play/embed/562e82f7a2bb045f1870d323378c5680/"
-                            frameBorder="0"
-                            allow="clipboard-write; autoplay"
-                            allowFullScreen
-                        ></iframe>
+                        {aboutVideo && <VideoBlock {...aboutVideo} showTitle={false} />}
                     </div>
                 </div>
             </Container>

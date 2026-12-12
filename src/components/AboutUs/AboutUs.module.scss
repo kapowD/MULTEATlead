@@ -84,3 +84,5 @@
         padding-top: 75%; // 4:3 на мобильных
     }
 }
+.videoContainer { padding-top: 0; align-self: center; }
+@media (max-width: 576px) { .videoContainer { padding-top: 0; margin: 16px 0 24px; } }

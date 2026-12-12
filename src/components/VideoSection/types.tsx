@@ -3,6 +3,7 @@
   title: string;
   description: string;
   thumbnail: string;
+  showTitle?: boolean;
 }
 
 export interface VideoSectionProps {
