@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react"
 import { defineConfig } from "vite"
 
 export default defineConfig({
-    base: "/",
+    base: "/MULTEATlead/",
     resolve: {
         alias: {
             "@": fileURLToPath(new URL("./src", import.meta.url)),
