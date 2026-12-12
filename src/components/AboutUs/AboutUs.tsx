@@ -2,7 +2,6 @@
 
 import { videoData } from "../VideoSection/data"
 import VideoBlock from "../VideoSection/VideoBlock"
-
 import styles from "./AboutUs.module.scss"
 const aboutVideo = videoData.find((video) => video.videoUrl.endsWith("562e82f7a2bb045f1870d323378c5680"))
 

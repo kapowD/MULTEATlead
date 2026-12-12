@@ -1,8 +1,8 @@
+import Buc40Passport from "../assets/documents/passports/Passport_MULTEAT_BUC40.pdf"
+import Cub40Passport from "../assets/documents/passports/Passport_MULTEAT_CUB40.pdf"
+import Next20Passport from "../assets/documents/passports/Passport_MULTEAT_NEXT20P.pdf"
 import Vmu230Passport from "../assets/documents/passports/Passport_MULTEAT_VMU230.pdf"
 import Vp300Passport from "../assets/documents/passports/Passport_MULTEAT_VP30034.pdf"
-import Next20Passport from "../assets/documents/passports/Passport_MULTEAT_NEXT20P.pdf"
-import Cub40Passport from "../assets/documents/passports/Passport_MULTEAT_CUB40.pdf"
-import Buc40Passport from "../assets/documents/passports/Passport_MULTEAT_BUC40.pdf"
 import type { Product, ProductCategory, ProductCategoryOption } from "../types/product"
 import { getCategoryLabel } from "../utils/categoryLabels"
 

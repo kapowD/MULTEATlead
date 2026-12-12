@@ -1,14 +1,14 @@
-﻿import { ArrowDown, ArrowRight, ArrowUp, Check, ExternalLink, MessageCircleQuestion } from "lucide-react"
+﻿import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
+import { ArrowDown, ArrowRight, ArrowUp, Check, ExternalLink, MessageCircleQuestion } from "lucide-react"
 import { Link } from "react-router-dom"
 
-import filterImage from "../../assets/how-to-buy/filter.png"
-import cardImage from "../../assets/how-to-buy/card.png"
 import addImage from "../../assets/how-to-buy/add.png"
+import cardImage from "../../assets/how-to-buy/card.png"
 import checkoutImage from "../../assets/how-to-buy/checkout.png"
+import contactFieldsImage from "../../assets/how-to-buy/contact-fields.png"
+import filterImage from "../../assets/how-to-buy/filter.png"
 import orderImage from "../../assets/how-to-buy/order-details.png"
 import orderSubmitImage from "../../assets/how-to-buy/order-submit.png"
-import contactFieldsImage from "../../assets/how-to-buy/contact-fields.png"
-import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
 import styles from "./how-to-buy.module.scss"
 
 const steps = [

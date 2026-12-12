@@ -1,13 +1,13 @@
-﻿import Archive0 from "../assets/documents/passports/Passport_MULTEAT_eco18(06.11.2016).pdf"
+﻿import MzhTT20Document from "../assets/documents/MZhTT-20/manual_MJTT (1).pdf"
+import Archive0 from "../assets/documents/passports/Passport_MULTEAT_eco18(06.11.2016).pdf"
 import Archive1 from "../assets/documents/passports/Passport_MULTEAT_eco40.pdf"
-import Archive2 from "../assets/documents/passports/Passport_MULTEAT_MULper(rev29.05.15).pdf"
-import Archive3 from "../assets/documents/passports/Passport_MULTEAT_MULper.pdf"
 import Archive4 from "../assets/documents/passports/Passport_MULTEAT_MUL_MEper(rev27.09.17).pdf"
+import Archive3 from "../assets/documents/passports/Passport_MULTEAT_MULper.pdf"
+import Archive2 from "../assets/documents/passports/Passport_MULTEAT_MULper(rev29.05.15).pdf"
 import Archive5 from "../assets/documents/passports/Passport_MULTEAT_NEXT_18.pdf"
 import Archive6 from "../assets/documents/passports/Passport_MULTEAT_NEXT_20.pdf"
 import Archive7 from "../assets/documents/passports/Passport_MULTEAT_PLUS_rev19.12.16.pdf"
 import Archive8 from "../assets/documents/passports/Passport_MULTEAT_TEX20.pdf"
-import MzhTT20Document from "../assets/documents/MZhTT-20/manual_MJTT (1).pdf"
 
 export type PdfDoc = {
   id: string;
