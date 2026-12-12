@@ -25,7 +25,7 @@ function App() {
         <ThemeProvider theme={theme}>
             <CssBaseline />
             <HelmetProvider>
-                <Router>
+                <Router basename={import.meta.env.PROD ? import.meta.env.BASE_URL : "/"}>
                     <ScrollToTop />
                     <CartProvider>
                         <Header />
