@@ -1,4 +1,4 @@
-.page {
+﻿.page {
   min-height: 100vh;
   padding: 32px 0 56px;
   background: linear-gradient(135deg, #f5f7fa 0%, #e8eef7 100%);
@@ -202,3 +202,6 @@
     width: 100%;
   }
 }
+.intro { color: #555d63; line-height: 1.5; margin: 10px 0 20px; font-size: 16px; }
+.buttonPrimary:focus-visible, .buttonGhost:focus-visible, .backButton:focus-visible { outline: 3px solid #a87e00; outline-offset: 3px; }
+@media (max-width: 420px) { .actions { flex-direction: row; } }

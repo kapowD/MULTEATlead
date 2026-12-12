@@ -1,4 +1,4 @@
-import { videoData } from "@components/VideoSection/data"
+﻿import { videoData } from "@components/VideoSection/data"
 import VideoSectionBox from "@components/VideoSection/VideoSectionBox"
 import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
 

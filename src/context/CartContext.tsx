@@ -54,6 +54,9 @@ const loadItems = (): CartItem[] => {
     }
 }
 
+// Удалённая из каталога модель не должна оставаться доступной для заказа.
+const availableItems = (items: CartItem[]) => items.filter((item) => item.product?.id !== 7)
+
 // ===== reducer =====
 const cartReducer = (state: CartState, action: CartAction): CartState => {
     switch (action.type) {
@@ -100,7 +103,7 @@ const initialState: CartState = { items: [], total: 0, itemCount: 0 }
 export const CartProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
     // при старте читаем localStorage
     const [state, dispatch] = useReducer(cartReducer, initialState, (init) =>
-        calculateTotals({ ...init, items: loadItems() })
+        calculateTotals({ ...init, items: availableItems(loadItems()) })
     )
 
     // при изменении items — сохраняем
@@ -114,7 +117,7 @@ export const CartProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
             if (e.key === STORAGE_KEY && e.newValue) {
                 try {
                     const { items } = JSON.parse(e.newValue) as { items?: CartItem[] }
-                    if (Array.isArray(items)) dispatch({ type: "SET_ITEMS", payload: items })
+                    if (Array.isArray(items)) dispatch({ type: "SET_ITEMS", payload: availableItems(items) })
                 } catch {
                     // Игнорируем повреждённые данные другой вкладки.
                 }

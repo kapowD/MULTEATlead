@@ -1,4 +1,4 @@
-import { ArrowLeft, Download, ExternalLink, FileText } from "lucide-react"
+﻿import { ArrowLeft, Download, ExternalLink, FileText } from "lucide-react"
 import React from "react"
 import { useNavigate } from "react-router-dom"
 
@@ -33,7 +33,8 @@ const Archive: React.FC = () => {
                 </div>
 
                 <header className={styles.header}>
-                    <h1 className={styles.title}>Архив документов (PDF)</h1>
+                    <h1 className={styles.title}>Архив документов</h1>
+                    <p className={styles.intro}>Паспорта и документы на ранее выпускавшуюся продукцию MULTEAT.</p>
                 </header>
 
                 <div className={styles.list}>

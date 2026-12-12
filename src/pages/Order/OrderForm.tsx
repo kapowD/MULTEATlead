@@ -1,4 +1,4 @@
-import { PageMeta } from "@shared/ui/PageMeta/PageMeta" // ✅ добавили
+﻿import { PageMeta } from "@shared/ui/PageMeta/PageMeta" // ✅ добавили
 import {
     ArrowLeft,
     Mail,
@@ -338,7 +338,7 @@ const OrderForm: React.FC = () => {
                                     </label>
                                     <p id="message-hint" className={styles.fieldHint}>
                                         Укажите адрес доставки, желаемую транспортную компанию и
-                                        другие детали заказа. Стандартный способ доставки описан в
+                                        другие детали заказа. Подробнее об оформлении — в
                                         разделе «Как купить».
                                     </p>
                                     <textarea
@@ -466,3 +466,4 @@ const OrderForm: React.FC = () => {
 }
 
 export default OrderForm
+
