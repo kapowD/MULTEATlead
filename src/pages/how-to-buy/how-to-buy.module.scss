@@ -97,3 +97,6 @@
 .orderImages .contacts img { display: block; width: 100%; height: auto; }
 @media (max-width: 750px) { .imageArea { flex: initial; } }
 .visual figcaption { display: grid; justify-content: start; gap: 8px; }
+.header h1 { font-size: var(--brand-heading-size); }
+.heroButton, .button { background: var(--brand-yellow); border-radius: var(--brand-button-radius); }
+.heroButton:hover, .button:hover { background: var(--brand-yellow-hover); }

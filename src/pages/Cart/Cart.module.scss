@@ -513,3 +513,5 @@
         border-width: 1.5px;
     }
 }
+.shopButton, .checkoutButton { background: var(--brand-yellow); color: var(--brand-ink); border-radius: var(--brand-button-radius); box-shadow: none; }
+.shopButton:hover, .checkoutButton:hover:not(:disabled) { background: var(--brand-yellow-hover); color: var(--brand-ink); box-shadow: none; }

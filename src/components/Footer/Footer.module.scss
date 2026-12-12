@@ -172,3 +172,25 @@
         margin: 0; // 👈 убираем auto, flex сам выровняет
     }
 }
+.footer { background: #242424; padding: 38px 0; }
+.grid { gap: 32px; }
+.title, .icon { color: var(--brand-yellow); }
+.title { margin-top: 0; font-size: 1rem; }
+.subtitle, .contactItem, .bankDetails { font-size: .9rem; font-weight: 400; line-height: 1.6; }
+.subtitle { margin: 0 0 3px; }
+.link { font-size: .95rem; line-height: 1.7; }
+.link:focus-visible { outline: 2px solid var(--brand-yellow); outline-offset: 3px; }
+.bankInfo { font-size: .85rem; font-weight: 400; overflow-wrap: anywhere; }
+.button { background: var(--brand-yellow) !important; color: var(--brand-ink) !important; border-radius: var(--brand-button-radius) !important; text-transform: none !important; font-weight: 700 !important; box-shadow: none !important; }
+.button:hover { background: var(--brand-yellow-hover) !important; }
+.button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 767px) {
+    .footer { padding: 32px 0; }
+    .grid { gap: 24px; padding: 0; }
+    .grid > div + div { border-top: 1px solid #484848; padding-top: 24px; }
+    .grid > div:last-child { align-items: flex-start; text-align: left; }
+    .grid > div:last-child .questionText { text-align: left; }
+    .grid > div:last-child .button { margin: 0; }
+    .link { padding: 3px 0; }
+}
+@media (max-width: 767px) { .footer :global(.MuiContainer-root) { padding-left: 20px; padding-right: 20px; } }

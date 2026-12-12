@@ -94,3 +94,10 @@ li {
     color: $text-secondary;
     line-height: $line-height-base;
 }
+:root {
+    --brand-yellow: #ffd600;
+    --brand-yellow-hover: #e5bf00;
+    --brand-ink: #1d1d1d;
+    --brand-button-radius: 6px;
+    --brand-heading-size: clamp(32px, 3.5vw, 46px);
+}

@@ -51,3 +51,5 @@
 @media (max-width: 1100px) { .configurator { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .configPanel, .summaryPanel { padding: 15px; } .topControls, .controlsRow { grid-template-columns: 1fr; } .priceTable th, .priceTable td { font-size: .8rem; } .priceTable th { padding: 8px 4px; } .partButton { padding: 7px 6px; } }
 @media (max-width: 360px) { .summaryFooter { flex-wrap: wrap; } .cartButton { flex: 1; } }
+.addButton, .cartButton { background: var(--brand-yellow); color: var(--brand-ink); border-radius: var(--brand-button-radius); }
+.addButton:hover:not(:disabled), .cartButton:hover:not(:disabled) { background: var(--brand-yellow-hover); }

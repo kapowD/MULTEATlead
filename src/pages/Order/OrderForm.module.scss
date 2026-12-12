@@ -491,3 +491,6 @@
 .fileInput { display: block; position: absolute; width: 1px; height: 1px; opacity: 0; }
 .fileInput:focus-visible + .fileButton { outline: 3px solid #333; outline-offset: 3px; }
 @media (max-width: 460px) { .captchaContainer { padding: 12px; } .confirmation { padding: 24px; } }
+.submitButton { background: var(--brand-yellow); color: var(--brand-ink); border-radius: var(--brand-button-radius); }
+.submitButton:hover:not(:disabled) { background: var(--brand-yellow-hover); color: var(--brand-ink); }
+.title { font-size: var(--brand-heading-size); }

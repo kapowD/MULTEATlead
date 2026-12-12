@@ -146,3 +146,5 @@
     }
 }
 
+.title { font-size: var(--brand-heading-size); }
+@media (max-width: 768px) { .title { font-size: var(--brand-heading-size); } }

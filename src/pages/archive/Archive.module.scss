@@ -205,3 +205,14 @@
 .intro { color: #555d63; line-height: 1.5; margin: 10px 0 20px; font-size: 16px; }
 .buttonPrimary:focus-visible, .buttonGhost:focus-visible, .backButton:focus-visible { outline: 3px solid #a87e00; outline-offset: 3px; }
 @media (max-width: 420px) { .actions { flex-direction: row; } }
+.title { font-size: var(--brand-heading-size); }
+.list { gap: 0; overflow: hidden; background: #fff; border: 1px solid #e0e3e5; border-radius: 10px; }
+.row { border: 0; border-radius: 0; box-shadow: none; padding: 16px 20px; }
+.row + .row { border-top: 1px solid #e8e8e8; }
+.iconWrap { color: #806600; background: #fff7cf; }
+.buttonPrimary { background: #fff3b3; color: #1d1d1d; box-shadow: none; }
+.buttonPrimary:hover { background: var(--brand-yellow); box-shadow: none; }
+.buttonGhost { border-color: transparent; color: #4a4a4a; }
+.buttonGhost:hover { background: #f2f2f2; }
+@media (max-width: 720px) { .row { padding: 16px; } .actions { grid-column: 2; } }
+@media (max-width: 420px) { .buttonPrimary, .buttonGhost { width: auto; } }

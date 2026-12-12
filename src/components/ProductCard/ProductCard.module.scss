@@ -204,3 +204,5 @@
         font-size: 1.125rem;
     }
 }
+.button { background: var(--brand-yellow); color: var(--brand-ink); border-radius: var(--brand-button-radius); box-shadow: none; }
+.button:hover:not(:disabled) { background: var(--brand-yellow-hover); box-shadow: none; }
