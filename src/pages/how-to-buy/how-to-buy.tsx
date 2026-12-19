@@ -1,4 +1,4 @@
-﻿import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
+import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
 import { ArrowDown, ArrowRight, ArrowUp, Check, ExternalLink, MessageCircleQuestion } from "lucide-react"
 import { Link } from "react-router-dom"
 

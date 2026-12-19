@@ -4,39 +4,7 @@ import React, { useMemo, useState } from "react"
 import { products } from "../../catalog/products"
 import { ProductFilter } from "../../components/ProductFilter/ProductFilter"
 import { ProductGrid } from "../../components/ProductGrid/ProductGrid"
-import type { ProductCategory } from "../../types/product"
 import styles from "./products.module.scss"
-
-const categoryDetails: Record<ProductCategory, { title: string; intro: string; items: string[] }> =
-    {
-        heaters: {
-            title: "Отопители и топливные баки",
-            intro: "Автономные отопители MULTEAT для нежилых помещений и комплектующие к ним.",
-            items: [
-                "Модель NEXT20P рассчитана на помещения объёмом до 200 м³.",
-                "Модели CUB40 и BUC40 рассчитаны на помещения объёмом до 800 м³.",
-                "Для NEXT20P можно отдельно заказать топливный бак MULTEAT 20.",
-            ],
-        },
-        fans: {
-            title: "Вентиляторы",
-            intro: "Вентиляторы помогают быстрее и равномернее прогревать воздух в помещении.",
-            items: [
-                "Навесной ВМУ 230-16 устанавливается непосредственно на отопитель.",
-                "Потолочный ВП 300-34 направляет скопившийся под потолком тёплый воздух вниз.",
-                "В больших помещениях можно установить несколько потолочных вентиляторов в холодных зонах.",
-            ],
-        },
-        parts: {
-            title: "Запчасти и дымоходы",
-            intro: "Сменные детали для отопителей MULTEAT и элементы дымохода.",
-            items: [
-                "Для части запчастей перед добавлением в корзину нужно выбрать совместимую модель или деталь.",
-                "При заказе седла, подвески, рычага или заслонки укажите модель отопителя и год выпуска в комментарии.",
-                "Для дымохода указан материал AISI 430 толщиной 0,5 мм; состав и стоимость комплекта можно собрать в конструкторе.",
-            ],
-        },
-    }
 
 const Products: React.FC = () => {
     const [selectedCategory, setSelectedCategory] = useState<string>("all")
@@ -64,11 +32,6 @@ const Products: React.FC = () => {
         })
     }, [selectedCategory, searchTerm])
 
-    const categoryInfo =
-        selectedCategory === "all"
-            ? undefined
-            : categoryDetails[selectedCategory as ProductCategory]
-
     return (
         <div className={styles.page}>
             <PageMeta
@@ -89,19 +52,6 @@ const Products: React.FC = () => {
                     onSearchChange={setSearchTerm}
                 />
 
-                {categoryInfo && (
-                    <section className={styles.categoryInfo} aria-label={categoryInfo.title}>
-                        <div className={styles.categoryInfoText}>
-                            <h2>{categoryInfo.title}</h2>
-                            <p>{categoryInfo.intro}</p>
-                            <ul>
-                                {categoryInfo.items.map((item) => (
-                                    <li key={item}>{item}</li>
-                                ))}
-                            </ul>
-                        </div>
-                    </section>
-                )}
 
                 <div className={styles.results}>
                     <h2 className={styles.resultCount}>

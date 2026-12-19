@@ -275,17 +275,6 @@ const ProductDetail: React.FC = () => {
                                                     установки и эксплуатации устройства, а также отсутствия
                                                     внешних повреждений.
                                                 </p>
-                                                <p className={styles.warning}>
-                                                    На тарелки и дефлектор гарантия не распространяется!
-                                                    Тарелку и дефлектор всегда можно заказать на сайте:
-                                                    <a
-                                                        href="https://www.multeat.ru"
-                                                        target="_blank"
-                                                        rel="noopener noreferrer"
-                                                    >
-                                                        www.multeat.ru
-                                                    </a>
-                                                </p>
                                             </div>
                                         )}
                                     </div>

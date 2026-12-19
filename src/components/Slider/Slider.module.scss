@@ -13,3 +13,4 @@
 .active::after { width: 22px; border-radius: 8px; background: white; }
 @media (max-width: 600px) { .slideContent { width: calc(100% - 110px); padding: 12px; } .slideContent h1 { font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { .slide { transition: none; } }
+.slideContent { background: #ffd700; }

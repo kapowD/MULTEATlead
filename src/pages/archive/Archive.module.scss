@@ -216,3 +216,6 @@
 .buttonGhost:hover { background: #f2f2f2; }
 @media (max-width: 720px) { .row { padding: 16px; } .actions { grid-column: 2; } }
 @media (max-width: 420px) { .buttonPrimary, .buttonGhost { width: auto; } }
+.title { font-family: Arial, sans-serif; font-size: 4rem; font-weight: 700; }
+@media (max-width: 768px) { .title { font-size: 2.6rem; } }
+@media (max-width: 576px) { .title { font-size: 2rem; } }

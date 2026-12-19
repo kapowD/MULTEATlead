@@ -169,6 +169,7 @@ export const products: Product[] = [
             "Вентилятор, вид сзади.",
         ],
         price: 62900,
+        warranty: "5 лет",
         description:
             "Отопитель на отработанном масле с передней системой топливоподачи для помещений до 800 м³.",
         fullDescription: `Отопитель MULTEAT BUC40 работает на отработанных маслах, обеспечивая их бездымное сгорание, и предназначен для отопления нежилых, взрывобезопасных помещений объёмом до 800 м³: СТО, гаражей, складов, теплиц, бытовок и мобильных построек.
@@ -208,6 +209,7 @@ export const products: Product[] = [
             "Топливный бак с открытой крышкой.",
         ],
         price: 6750,
+        warranty: "5 лет",
         description: "Топливный бак объёмом 20 л для отопителя MULTEAT NEXT20P.",
         fullDescription: `Топливный бак предназначен для отопителя MULTEAT NEXT20P. Он также подходит к некоторым более ранним моделям отопителей. Совместимость со старой моделью можно уточнить у продавца по телефону или электронной почте.
 
@@ -275,6 +277,7 @@ export const products: Product[] = [
             "Вентилятор ВП 300-34, установленный на потолке.",
         ],
         price: 4800,
+        warranty: "5 лет",
         description:
             "Потолочный вентилятор для равномерного прогрева помещения и снижения теплопотерь через кровлю.",
         fullDescription: `Потолочный вентилятор устанавливается в верхней части помещения и направляет скопившийся под потолком тёплый воздух вниз. Это помогает снизить теплопотери через кровлю и равномернее прогреть помещение.
@@ -311,7 +314,7 @@ export const products: Product[] = [
         image: partImage("MULTEAT_zap_deflektor_plus-eco18-grate-next.jpg"),
         images: [partImage("MULTEAT_zap_deflektor_plus-eco18-grate-next.jpg")],
         imageDescriptions: ["Дефлектор для отопителей MULTEAT PLUS, eco18, GRATE, NEXT и TEX."],
-        price: 800,
+        price: 1000,
         description: "Дефлектор для совместимых моделей отопителей MULTEAT.",
         fullDescription:
             "Дефлектор для моделей MULTEAT PLUS, eco18, GRATE, NEXT и TEX. При оформлении заказа выберите модель отопителя.",
@@ -326,7 +329,7 @@ export const products: Product[] = [
         image: partImage("MULTEAT_zap_deflektor_multeat_mul-eco40-cub.jpg"),
         images: [partImage("MULTEAT_zap_deflektor_multeat_mul-eco40-cub.jpg")],
         imageDescriptions: ["Дефлектор для отопителей MULTEAT MUL, eco40 и CUB."],
-        price: 1100,
+        price: 1400,
         description: "Дефлектор для совместимых моделей отопителей MULTEAT.",
         fullDescription:
             "Дефлектор для моделей MULTEAT MUL, eco40 и CUB. При оформлении заказа выберите модель отопителя.",
@@ -341,7 +344,7 @@ export const products: Product[] = [
         image: partImage("MULTEAT_zap_tarelka_mul-eco40-cub.jpg"),
         images: [partImage("MULTEAT_zap_tarelka_mul-eco40-cub.jpg")],
         imageDescriptions: ["Топливная тарелка для отопителей MULTEAT MUL, eco40 и CUB."],
-        price: 900,
+        price: 1000,
         description: "Топливная тарелка для совместимых моделей отопителей MULTEAT.",
         fullDescription:
             "Топливная тарелка для моделей MULTEAT MUL, eco40 и CUB. При оформлении заказа выберите модель отопителя.",
@@ -356,7 +359,7 @@ export const products: Product[] = [
         image: partImage("MULTEAT_zap_tarelka_plus-eco18-grate-next.jpg"),
         images: [partImage("MULTEAT_zap_tarelka_plus-eco18-grate-next.jpg")],
         imageDescriptions: ["Топливная тарелка для отопителей MULTEAT PLUS, GRATE, eco18, NEXT и TEX."],
-        price: 450,
+        price: 550,
         description: "Топливная тарелка для совместимых моделей отопителей MULTEAT.",
         fullDescription:
             "Топливная тарелка для моделей MULTEAT PLUS, GRATE, eco18, NEXT и TEX. При оформлении заказа выберите модель отопителя.",
@@ -371,7 +374,7 @@ export const products: Product[] = [
         image: partImage("MULTEAT_zap_sedlo-podveska-rychag-zaslonka.jpg"),
         images: [partImage("MULTEAT_zap_sedlo-podveska-rychag-zaslonka.jpg")],
         imageDescriptions: ["Седло, подвеска, рычаг и заслонка отопителя MULTEAT."],
-        price: 500,
+        price: 800,
         description: "Выберите нужную деталь. Цена указана за одну позицию.",
         fullDescription:
             "При оформлении заказа укажите заводской номер изделия или модель отопителя и год выпуска. Выбранная деталь будет добавлена в заказ.",

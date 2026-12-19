@@ -1,5 +1,6 @@
 import React, { createContext, ReactNode,useContext, useEffect, useReducer } from "react"
 
+import { products } from "../catalog/products"
 import { Product } from "../types/product"
 
 export type CartItemKey = number | string
@@ -55,7 +56,14 @@ const loadItems = (): CartItem[] => {
 }
 
 // Удалённая из каталога модель не должна оставаться доступной для заказа.
-const availableItems = (items: CartItem[]) => items.filter((item) => item.product?.id !== 7)
+const availableItems = (items: CartItem[]) => items
+    .filter((item) => item.product?.id !== 7)
+    .map((item) => {
+        const current = products.find((product) => product.id === item.product.id)
+        return current && item.product.configuration?.type !== "chimney"
+            ? { ...item, product: { ...item.product, price: current.price } }
+            : item
+    })
 
 // ===== reducer =====
 const cartReducer = (state: CartState, action: CartAction): CartState => {

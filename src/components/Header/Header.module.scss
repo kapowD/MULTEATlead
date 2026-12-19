@@ -36,3 +36,9 @@
     font-size: 1.25rem;
     font-weight: 500;
 }
+.header { padding: 4px 12px; }
+.container { padding-top: 0; padding-bottom: 0; }
+.header { max-height: none; }
+.toolbar { min-height: 0 !important; }
+.logo { display: block; height: 72px; max-width: 100%; width: auto; }
+@media (max-width: 576px) { .logo { height: 64px; } }
