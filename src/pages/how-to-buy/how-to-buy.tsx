@@ -1,5 +1,5 @@
 import { PageMeta } from "@shared/ui/PageMeta/PageMeta"
-import { ArrowDown, ArrowRight, ArrowUp, Check, ExternalLink, MessageCircleQuestion } from "lucide-react"
+import { ArrowDown, ArrowRight, ArrowUp, Check, ExternalLink } from "lucide-react"
 import { Link } from "react-router-dom"
 
 import addImage from "../../assets/how-to-buy/add.png"
@@ -61,11 +61,6 @@ export default function HowToBuy() {
                     <div><h2>Что будет после отправки?</h2><p>Мы свяжемся с вами, чтобы уточнить наличие, стоимость, оплату и доставку. Варианты транспортной компании и сроки согласуем вместе.</p></div>
                 </section>
             </div>
-            <section className={styles.bottomBanner}>
-                <MessageCircleQuestion size={32} aria-hidden="true" />
-                <h2>Остались вопросы?</h2><p>Поможем с выбором товара и оформлением заказа.</p>
-                <Link className={styles.button} to="/ask">Задать вопрос <ArrowRight size={20} aria-hidden="true" /></Link>
-            </section>
         </main>
     )
 }
